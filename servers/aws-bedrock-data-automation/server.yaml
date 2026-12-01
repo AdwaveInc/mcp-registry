@@ -11,7 +11,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/3299148?v=4
 source:
   project: https://github.com/awslabs/mcp
-  commit: 780e3f1d57c77f9c0b88279711c5b95e23cfb91d
+  commit: c11c2b02b6133b3eb3d6b7cdd0c1d10c7253167a
   directory: src/aws-bedrock-data-automation-mcp-server
 config:
   description: Configure AWS credentials and S3 bucket for data automation
