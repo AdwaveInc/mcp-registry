@@ -12,7 +12,7 @@ about:
   icon: https://avatars.githubusercontent.com/u/77906174?s=200&v=4
 source:
   project: https://github.com/exa-labs/exa-mcp-server
-  commit: 9c69a3b45b228243215c59673e54c5bf321bb416
+  commit: dc5119ddb8b2362c7d10d5c9e31a95e2d7cdd8a5
 config:
   secrets:
     - name: exa.api_key
