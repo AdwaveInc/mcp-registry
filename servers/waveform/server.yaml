@@ -1,0 +1,22 @@
+name: waveform
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: web
+  tags:
+    - web
+    - design
+    - website-builder
+    - remote
+about:
+  title: Waveform
+  description: Create, revise, publish and download landing pages and websites from a brief
+  icon: https://raw.githubusercontent.com/AdwaveInc/waveform-plugins/main/claude/.claude-plugin/icon.svg
+remote:
+  transport_type: streamable-http
+  url: https://getwaveform.com/mcp
+oauth:
+  - provider: waveform
+    secret: waveform.personal_access_token
+    env: WAVEFORM_PERSONAL_ACCESS_TOKEN
